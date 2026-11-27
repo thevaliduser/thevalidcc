@@ -1,0 +1,254 @@
+
+
+<header>
+  <div class="wrap nav">
+    <a href="#top" class="logo">
+      <div class="mark">V</div>
+      <span>VAULTCC<small>CARDS &amp; PROXIES</small></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#cards">Cards</a>
+      <a href="#proxies">Proxies</a>
+      <a href="#how">How it works</a>
+      <a href="#payment">Payment</a>
+      <a href="#faq">FAQ</a>
+      <a href="#cards" class="nav-cta">Browse stock</a>
+    </nav>
+    <button class="burger" id="burger" aria-label="Menu">☰</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <div class="wrap hero">
+    <div class="badge"><span class="dot"></span>Live stock · Manual delivery</div>
+    <h1>Fresh cards with <em>real balance</em>.<br>Delivered in minutes.</h1>
+    <p>100+ verified Visa, Mastercard, AMEX, Discover, JCB and UnionPay cards. Pick one, pay in BTC, send your proof on Telegram — we hand it over manually, no waiting on bots.</p>
+    <div class="hero-btns">
+      <a href="#cards" class="btn btn-primary">Browse cards →</a>
+      <a href="#proxies" class="btn btn-ghost">SOCKS5 &amp; MAC</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b id="statCards">100+</b><span>Cards in stock</span></div>
+      <div class="stat"><b>6</b><span>Networks</span></div>
+      <div class="stat"><b>BTC</b><span>Only payment</span></div>
+      <div class="stat"><b>24/7</b><span>Telegram support</span></div>
+    </div>
+  </div>
+
+  
+  <section id="cards">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Product 01</div>
+        <h2>Credit card stock</h2>
+        <p>Every listing shows its real available balance. First tier is $20 flat — the rest are priced by balance tier.</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="filters" id="filters">
+          <button class="chip active" data-f="all">All</button>
+          <button class="chip" data-f="visa">Visa</button>
+          <button class="chip" data-f="mc">Mastercard</button>
+          <button class="chip" data-f="amex">AMEX</button>
+          <button class="chip" data-f="disc">Discover</button>
+          <button class="chip" data-f="other">Other</button>
+        </div>
+        <input class="search" id="search" type="search" placeholder="Search country or brand…">
+      </div>
+
+      <div class="grid" id="cardGrid"></div>
+      <p class="note" id="countNote" style="margin-top:18px"></p>
+    </div>
+  </section>
+
+  
+  <section id="proxies">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Product 02</div>
+        <h2>Proxies &amp; MAC addresses</h2>
+        <p>Clean infrastructure to run your cards without burning them. Credentials issued right after confirmation.</p>
+      </div>
+      <div class="proxy-grid">
+        <div class="proxy">
+          <div class="icon">🛡</div>
+          <h3>SOCKS5 Proxy</h3>
+          <p>Residential-grade SOCKS5 endpoint with dedicated auth.</p>
+          <ul class="feat">
+            <li>High anonymity, no DNS leak</li>
+            <li>Dedicated IP + login issued</li>
+            <li>Stable for long sessions</li>
+            <li>Works with any antidetect browser</li>
+          </ul>
+          <div class="proxy-foot">
+            <div class="price">$15<span>USD</span></div>
+            <button class="buy" data-buy="SOCKS5 Proxy · 30 days" data-price="15">Buy now</button>
+          </div>
+        </div>
+        <div class="proxy">
+          <div class="icon">🖧</div>
+          <h3>MAC Address</h3>
+          <p>Freshly generated MAC address, clean and non-blacklisted.</p>
+          <ul class="feat">
+            <li>Randomized vendor prefix</li>
+            <li>No reuse across orders</li>
+            <li>Ready to paste into your setup</li>
+            <li>Delivered manually on Telegram</li>
+          </ul>
+          <div class="proxy-foot">
+            <div class="price">$20<span>USD</span></div>
+            <button class="buy" data-buy="MAC Address · fresh" data-price="20">Buy now</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">Process</div>
+        <h2>Four steps, zero guesswork</h2>
+      </div>
+      <div class="steps">
+        <div class="step"><i>1</i><h4>Pick your item</h4><p>Choose a card or a proxy. The price and balance are locked to that listing.</p></div>
+        <div class="step"><i>2</i><h4>Pay in BTC</h4><p>Send the exact amount to the address shown at checkout.</p></div>
+        <div class="step"><i>3</i><h4>Send proof</h4><p>Upload the payment screenshot, paste the transaction ID, and message us on Telegram.</p></div>
+        <div class="step"><i>4</i><h4>Get your item</h4><p>We verify on-chain and hand over the details manually — usually within minutes.</p></div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="payment">
+    <div class="wrap">
+      <div class="pay">
+        <div>
+          <span class="btc-tag">₿ Bitcoin · BTC only</span>
+          <h3>Send payment to this address</h3>
+          <p class="note">Bitcoin mainnet only. Do not send BEP-20, ERC-20 or Lightning. Always double-check the first and last characters.</p>
+          <div class="addr">
+            <code id="payAddr">bc1q5s25hp5cmpd2xtpu7spqg8e8waxygwj09tf29f</code>
+            <button class="copy" data-copy="bc1q5s25hp5cmpd2xtpu7spqg8e8waxygwj09tf29f">Copy</button>
+          </div>
+          <p class="note">After paying, send the screenshot + transaction ID to Telegram <b>@usernowids</b> and we release your order.</p>
+        </div>
+        <div class="qr-box">
+          <img id="qrImg" alt="BTC address QR" src="https://api.qrserver.com/v1/create-qr-code/?size=220x220&amp;margin=6&amp;data=bitcoin%3Abc1q5s25hp5cmpd2xtpu7spqg8e8waxygwj09tf29f">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="kicker">FAQ</div>
+        <h2>Before you buy</h2>
+      </div>
+      <details><summary>How fast is delivery?</summary><p>Manual, but fast. Once the transaction shows up and you message us on Telegram with the screenshot and TXID, delivery usually lands within minutes. Worst case a few hours if we're asleep.</p></details>
+      <details><summary>What exactly do I receive?</summary><p>Full card details: number, expiry, CVV, holder name, and the balance on file. For proxies you get IP, port, username and password.</p></details>
+      <details><summary>Is the balance guaranteed?</summary><p>The balance shown is what's on the card at listing time. It can move while the card sits in stock, so the figure is accurate at the moment of handover.</p></details>
+      <details><summary>What if a card is dead on arrival?</summary><p>Report it on Telegram with the TXID within 24 hours and we replace it. No replacement after the card has been used or the balance spent.</p></details>
+      <details><summary>Do you accept anything besides BTC?</summary><p>BTC only, mainnet, to the address above. Nothing else.</p></details>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>© <span id="yr"></span> VAULTCC — cards &amp; proxies.</div>
+    <div>
+      Support: <a href="https://t.me/usernowids" rel="noopener">@usernowids</a> ·
+      <a href="#payment">BTC address</a>
+    </div>
+  </div>
+</footer>
+
+<a class="tg-float" href="https://t.me/usernowids" rel="noopener">
+  <svg viewBox="0 0 24 24"><path d="M9.8 15.4 9.6 19c.5 0 .7-.2 1-.5l2.4-2.3 5 3.6c.9.5 1.5.2 1.8-.8l3.2-15.1c.3-1.3-.4-1.8-1.3-1.5L1.5 9.9c-1.3.5-1.3 1.2-.2 1.6l4.7 1.5L17 5.6c.5-.3 1-.1.6.2z"></path></svg>
+  <span>Telegram support</span>
+</a>
+
+
+<div class="modal" id="modal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="modalTitle">Checkout</h3>
+      <button class="x" id="closeModal">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="pbar"><i class="on" id="p1"></i><i id="p2"></i><i id="p3"></i></div>
+
+      
+      <div class="step-view on" id="v1">
+        <div class="sum">
+          <div><div class="t" id="sumTitle">—</div><div class="s" id="sumSub">—</div></div>
+          <div class="p" id="sumPrice">$0</div>
+        </div>
+        <p class="note" style="margin-bottom:16px">Confirm the item below, then continue to the BTC payment step.</p>
+        <div class="modal-foot">
+          <button class="btn btn-ghost" id="cancel1">Cancel</button>
+          <button class="btn btn-primary" id="toPay">Continue to payment</button>
+        </div>
+      </div>
+
+      
+      <div class="step-view" id="v2">
+        <div class="warn">Send <b>BTC (mainnet)</b> only. Orders are matched by the transaction ID you paste next.</div>
+        <div class="field">
+          <label>Amount</label>
+          <input id="btcAmount" readonly="" value="—">
+        </div>
+        <div class="field">
+          <label>BTC address</label>
+          <input id="addrField" readonly="" value="bc1q5s25hp5cmpd2xtpu7spqg8e8waxygwj09tf29f">
+        </div>
+        <button class="btn btn-ghost" style="width:100%;margin-bottom:16px" data-copy="bc1q5s25hp5cmpd2xtpu7spqg8e8waxygwj09tf29f">Copy address</button>
+        <div class="modal-foot">
+          <button class="btn btn-ghost" id="back1">Back</button>
+          <button class="btn btn-primary" id="toProof">I've paid</button>
+        </div>
+      </div>
+
+      
+      <div class="step-view" id="v3">
+        <div class="field">
+          <label>Payment screenshot</label>
+          <label class="drop" id="drop">
+            <input type="file" id="file" accept="image/*">
+            <div id="dropText">Click to upload the screenshot</div>
+          </label>
+        </div>
+        <div class="field">
+          <label>Transaction ID (TXID)</label>
+          <input id="txid" placeholder="Paste the BTC transaction hash">
+        </div>
+        <div class="modal-foot">
+          <button class="btn btn-ghost" id="back2">Back</button>
+          <button class="btn btn-primary">Submit order</button>
+        </div>
+      </div>
+
+      
+      <div class="step-view center" id="v4">
+        <div class="ok-ico">✓</div>
+        <h3 style="font-size:18px;font-weight:800">Order recorded</h3>
+        <p class="note" style="margin:10px 0 18px">
+          Now send your <b>screenshot</b> and <b>TXID</b> to Telegram <b>@usernowids</b> so we can verify and release the item.
+        </p>
+        <div class="oid" id="orderId">—</div>
+        <button class="btn btn-ghost" style="width:100%;margin:16px 0 10px" id="copyOrder">Copy order summary</button>
+        <a class="btn btn-primary" style="width:100%" href="https://t.me/usernowids" rel="noopener">Open Telegram →</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast">Copied</div>
+
